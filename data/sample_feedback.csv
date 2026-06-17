@@ -1,0 +1,11 @@
+feedback_id,customer_name,channel,location,feedback,date
+FB-001,Aisha Kapoor,Web,Terminal 1,"The security queue was painfully slow, but the staff member at the gate was polite and helped us board quickly.",2026-05-01
+FB-002,Daniel Smith,Mobile App,Terminal 2,"The mobile app crashed twice while I was trying to pay for extra baggage. Billing support took too long to respond.",2026-05-02
+FB-003,Maria Garcia,Kiosk,Terminal 3,"Great shopping options and clean facilities. Prices in the retail area were higher than expected.",2026-05-03
+FB-004,Kenji Tanaka,Email,Terminal 1,"My luggage was delayed and nobody could explain the process. This made the whole arrival experience stressful.",2026-05-04
+FB-005,Sophia Brown,Survey,Terminal 2,"The waiting area was comfortable and the Wi-Fi was reliable. Customer service was friendly.",2026-05-05
+FB-006,Ravi Mehta,Web,Terminal 3,"The restroom near gate C12 was dirty and the hand dryers were not working.",2026-05-06
+FB-007,Emma Wilson,Survey,Terminal 1,"I loved the quick check-in and clear signs throughout the airport.",2026-05-07
+FB-008,Omar Haddad,Email,Terminal 2,"The food court charged me twice and the cashier could not reverse the payment.",2026-05-08
+FB-009,Chen Wei,Web,Terminal 3,"Boarding was chaotic because announcements were unclear and staff seemed unprepared.",2026-05-09
+FB-010,Lina Novak,Mobile App,Terminal 1,"The airport lounge was excellent, but the booking confirmation email arrived after I had already checked in.",2026-05-10

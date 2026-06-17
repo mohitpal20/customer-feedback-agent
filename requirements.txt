@@ -1,0 +1,12 @@
+python-dotenv==1.0.1
+pydantic==2.8.2
+pandas==2.2.2
+openpyxl==3.1.5
+streamlit==1.37.1
+plotly==5.23.0
+langchain==0.2.14
+langchain-openai==0.1.22
+langgraph==0.2.14
+reportlab==4.2.2
+faiss-cpu==1.8.0.post1
+pytest==8.3.2
